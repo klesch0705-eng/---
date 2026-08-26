@@ -1,0 +1,42 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Visual Studio
+.vs/
+.vscode/
+*.sln
+*.csproj
+*.userprefs
+
+# IDEs
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+*.apk
+*.aab
+*.ipa
+*.xcarchive
+
+# Artifacts
+/Artifacts/
+/bin/
+/obj/
+
+# Packages
+/Packages/
+packages.lock.json
+
+# Test results
+/TestResults/

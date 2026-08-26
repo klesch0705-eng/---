@@ -1,0 +1,35 @@
+{
+  "projectName": "Магические руки",
+  "description": "VR игра с отслеживанием рук на Android и iOS",
+  "version": "0.1.0",
+  "unityVersion": "2022.3 LTS+",
+  "platforms": [
+    "Android",
+    "iOS"
+  ],
+  "targetAPI": {
+    "android": "31+",
+    "ios": "14+"
+  },
+  "xr": {
+    "enabled": true,
+    "plugin": "OpenXR",
+    "features": [
+      "Hand Tracking",
+      "Controller Support",
+      "Eye Gaze"
+    ]
+  },
+  "requiredPackages": [
+    "com.unity.xr.openxr",
+    "com.unity.xr.hands",
+    "com.unity.xr.interaction.toolkit",
+    "com.unity.inputsystem"
+  ],
+  "settings": {
+    "targetFramerate": 90,
+    "vrSupported": true,
+    "handTracking": true,
+    "colorSpace": "Linear"
+  }
+}
